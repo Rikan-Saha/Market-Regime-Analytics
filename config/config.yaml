@@ -1,0 +1,12 @@
+data:
+  input_path: "data/IMF_WEO.csv"
+  country: "India"
+
+model:
+  n_clusters: 4
+
+forecast:
+  horizon: 5
+
+output:
+  base_path: "outputs/"

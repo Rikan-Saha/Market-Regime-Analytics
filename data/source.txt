@@ -1,0 +1,2 @@
+1. Macroeconomic Data from International Monetary Fund (IMF) [https://data.imf.org/en/datasets/IMF.RES:WEO]
+2. Custom Data from *yfinance* python package [https://ranaroussi.github.io/yfinance/]
